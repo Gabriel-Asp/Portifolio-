@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Augusto Silva Pião - Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">GA</div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <section class="hero" id="sobre">
+            <div class="hero-content">
+                <h1>Gabriel Augusto Silva Pião</h1>
+                <p class="subtitle">Desenvolvedor | Criatividade & Tecnologia</p>
+                <p class="description">18 anos | Cursando Técnico em Desenvolvimento de Sistemas</p>
+                <div class="cta-buttons">
+                    <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                    <a href="#contato" class="btn btn-secondary">Entrar em Contato</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="gradient-box"></div>
+            </div>
+        </section>
+
+        <section class="projects" id="projetos">
+            <h2>Meus Projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Roupas</h3>
+                        <span class="tech-badge">Python</span>
+                    </div>
+                    <p>Sistema de gerenciamento de roupas desenvolvido em Python.</p>
+                    <a href="https://github.com/Gabriel-Asp/Roupas" target="_blank" class="project-link">
+                        Ver no GitHub →
+                    </a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Fogueira Final</h3>
+                        <span class="tech-badge">HTML/CSS</span>
+                    </div>
+                    <p>Projeto web criativo desenvolvido com HTML e CSS puro.</p>
+                    <a href="https://github.com/Gabriel-Asp/FogueiraFInal" target="_blank" class="project-link">
+                        Ver no GitHub →
+                    </a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Cafeteria</h3>
+                        <span class="tech-badge">HTML/CSS</span>
+                    </div>
+                    <p>Website responsivo de cafeteria com design moderno.</p>
+                    <a href="https://github.com/Gabriel-Asp/Cafeteria" target="_blank" class="project-link">
+                        Ver no GitHub →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <h2>Sobre Mim</h2>
+            <div class="about-content">
+                <p>Sou um desenvolvedor apaixonado por criar soluções inovadoras e criativas. Atualmente cursando Ensino Técnico em Desenvolvimento de Sistemas, com foco em aprender novas tecnologias e aprimorar minhas habilidades.</p>
+                <p>Tenho experiência com Python, HTML, CSS e estou sempre em busca de desafios que me permitam crescer como desenvolvedor.</p>
+                <div class="social-links">
+                    <a href="https://github.com/Gabriel-Asp" target="_blank" class="social-icon" title="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contato">
+            <h2>Entre em Contato</h2>
+            <div class="contact-container">
+                <form class="contact-form" action="https://formspree.io/f/xyzqwert" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> gabrielaugustosp02@gmail.com</p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/Gabriel-Asp" target="_blank">Gabriel-Asp</a></p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2025 Gabriel Augusto Silva Pião. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
